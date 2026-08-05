@@ -15,6 +15,7 @@ stages.
 ## What This Project Does
 
 **Part 1 — RAG Fundamentals**
+https://github.com/GabrielGT01/rag-chunking-retrieval-strategies
 1. Chunks a single document three ways — fixed-size, sentence-based, semantic — and
    compares how each one splits the text.
 2. Builds a retriever per chunking strategy and scores retrieval quality on 10 test
@@ -38,7 +39,7 @@ stages.
 
 | File | Description |
 |---|---|
-| `rag_project.ipynb` | Part 1: chunking comparison, naive RAG, failure analysis |
+| `rag_project.ipynb` | Part 1: chunking comparison, naive RAG, failure analysis | https://github.com/GabrielGT01/rag-chunking-retrieval-strategies
 | `rag_project_2A.ipynb` | Part 2: hybrid search, re-ranking, abstention fallback |
 | `brasserie-knowledge-base.txt` | Source corpus — 11-section restaurant knowledge base (hours, menu, policies, FAQs) |
 | `rag-project-report.pdf` | Write-up: retriever mechanics + top causes of naive RAG failure, with mitigations |
